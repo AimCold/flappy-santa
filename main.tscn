@@ -1,0 +1,327 @@
+[gd_scene format=4 uid="uid://c44pjuf4506e8"]
+
+[ext_resource type="Texture2D" uid="uid://34xeccorjgy" path="res://1797456064974.jpg" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://dawrxnetvy7kd" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://u333wsjow23y" path="res://player.tscn" id="2_h2yge"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dw050"]
+texture = ExtResource("1_0xm2m")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+6:1/0 = 0
+7:1/0 = 0
+8:1/0 = 0
+9:1/0 = 0
+10:1/0 = 0
+11:1/0 = 0
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+6:2/0 = 0
+7:2/0 = 0
+8:2/0 = 0
+9:2/0 = 0
+10:2/0 = 0
+11:2/0 = 0
+12:2/0 = 0
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+4:3/0 = 0
+5:3/0 = 0
+6:3/0 = 0
+7:3/0 = 0
+8:3/0 = 0
+9:3/0 = 0
+10:3/0 = 0
+11:3/0 = 0
+12:3/0 = 0
+13:3/0 = 0
+14:3/0 = 0
+15:3/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+5:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+11:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+5:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+11:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+3:6/0 = 0
+4:6/0 = 0
+5:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+9:6/0 = 0
+10:6/0 = 0
+11:6/0 = 0
+12:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+0:7/0 = 0
+1:7/0 = 0
+2:7/0 = 0
+3:7/0 = 0
+4:7/0 = 0
+5:7/0 = 0
+6:7/0 = 0
+7:7/0 = 0
+8:7/0 = 0
+9:7/0 = 0
+10:7/0 = 0
+11:7/0 = 0
+12:7/0 = 0
+13:7/0 = 0
+14:7/0 = 0
+15:7/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+5:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+11:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+5:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+11:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+3:10/0 = 0
+4:10/0 = 0
+5:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+9:10/0 = 0
+10:10/0 = 0
+11:10/0 = 0
+12:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+0:11/0 = 0
+1:11/0 = 0
+2:11/0 = 0
+3:11/0 = 0
+4:11/0 = 0
+5:11/0 = 0
+6:11/0 = 0
+7:11/0 = 0
+8:11/0 = 0
+9:11/0 = 0
+10:11/0 = 0
+11:11/0 = 0
+12:11/0 = 0
+13:11/0 = 0
+14:11/0 = 0
+15:11/0 = 0
+0:12/0 = 0
+1:12/0 = 0
+2:12/0 = 0
+3:12/0 = 0
+4:12/0 = 0
+5:12/0 = 0
+6:12/0 = 0
+7:12/0 = 0
+8:12/0 = 0
+9:12/0 = 0
+10:12/0 = 0
+11:12/0 = 0
+12:12/0 = 0
+13:12/0 = 0
+14:12/0 = 0
+15:12/0 = 0
+0:13/0 = 0
+1:13/0 = 0
+2:13/0 = 0
+3:13/0 = 0
+4:13/0 = 0
+5:13/0 = 0
+6:13/0 = 0
+7:13/0 = 0
+8:13/0 = 0
+9:13/0 = 0
+10:13/0 = 0
+11:13/0 = 0
+12:13/0 = 0
+13:13/0 = 0
+14:13/0 = 0
+15:13/0 = 0
+0:14/0 = 0
+1:14/0 = 0
+2:14/0 = 0
+3:14/0 = 0
+4:14/0 = 0
+5:14/0 = 0
+6:14/0 = 0
+7:14/0 = 0
+8:14/0 = 0
+9:14/0 = 0
+10:14/0 = 0
+11:14/0 = 0
+12:14/0 = 0
+13:14/0 = 0
+14:14/0 = 0
+15:14/0 = 0
+0:15/0 = 0
+1:15/0 = 0
+2:15/0 = 0
+3:15/0 = 0
+4:15/0 = 0
+5:15/0 = 0
+6:15/0 = 0
+7:15/0 = 0
+8:15/0 = 0
+9:15/0 = 0
+10:15/0 = 0
+11:15/0 = 0
+12:15/0 = 0
+13:15/0 = 0
+14:15/0 = 0
+15:15/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_hqtel"]
+tile_size = Vector2i(64, 64)
+sources/3 = SubResource("TileSetAtlasSource_dw050")
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1bvp3"]
+size = Vector2(3000, 8)
+
+[node name="Main" type="Node" unique_id=318277504]
+script = ExtResource("1_h2yge")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1077860844]
+texture_filter = 1
+repeat_size = Vector2(1023, 0)
+repeat_times = 3
+
+[node name="TileMapLayer" type="TileMapLayer" parent="Parallax2D" unique_id=1727565543]
+texture_filter = 1
+tile_map_data = PackedByteArray("AAD8/wAAAwAAAAYAAAD8/wEAAwAAAAcAAAD8/wIAAwAAAAgAAAD8/wMAAwAAAAkAAAD8/wQAAwAAAAoAAAD8/wUAAwAAAAsAAAD8/wYAAwAAAAwAAAD8/wcAAwAAAA0AAAD8/wgAAwAAAA4AAAD8/wkAAwAAAA8AAAD9/wAAAwABAAYAAAD9/wEAAwABAAcAAAD9/wIAAwABAAgAAAD9/wMAAwABAAkAAAD9/wQAAwABAAoAAAD9/wUAAwABAAsAAAD9/wYAAwABAAwAAAD9/wcAAwABAA0AAAD9/wgAAwABAA4AAAD9/wkAAwABAA8AAAD+/wAAAwACAAYAAAD+/wEAAwACAAcAAAD+/wIAAwACAAgAAAD+/wMAAwACAAkAAAD+/wQAAwACAAoAAAD+/wUAAwACAAsAAAD+/wYAAwACAAwAAAD+/wcAAwACAA0AAAD+/wgAAwACAA4AAAD+/wkAAwACAA8AAAD//wAAAwADAAYAAAD//wEAAwADAAcAAAD//wIAAwADAAgAAAD//wMAAwADAAkAAAD//wQAAwADAAoAAAD//wUAAwADAAsAAAD//wYAAwADAAwAAAD//wcAAwADAA0AAAD//wgAAwADAA4AAAD//wkAAwADAA8AAAAAAAAAAwAEAAYAAAAAAAEAAwAEAAcAAAAAAAIAAwAEAAgAAAAAAAMAAwAEAAkAAAAAAAQAAwAEAAoAAAAAAAUAAwAEAAsAAAAAAAYAAwAEAAwAAAAAAAcAAwAEAA0AAAAAAAgAAwAEAA4AAAAAAAkAAwAEAA8AAAABAAAAAwAFAAYAAAABAAEAAwAFAAcAAAABAAIAAwAFAAgAAAABAAMAAwAFAAkAAAABAAQAAwAFAAoAAAABAAUAAwAFAAsAAAABAAYAAwAFAAwAAAABAAcAAwAFAA0AAAABAAgAAwAFAA4AAAABAAkAAwAFAA8AAAACAAAAAwAGAAYAAAACAAEAAwAGAAcAAAACAAIAAwAGAAgAAAACAAMAAwAGAAkAAAACAAQAAwAGAAoAAAACAAUAAwAGAAsAAAACAAYAAwAGAAwAAAACAAcAAwAGAA0AAAACAAgAAwAGAA4AAAACAAkAAwAGAA8AAAADAAAAAwAHAAYAAAADAAEAAwAHAAcAAAADAAIAAwAHAAgAAAADAAMAAwAHAAkAAAADAAQAAwAHAAoAAAADAAUAAwAHAAsAAAADAAYAAwAHAAwAAAADAAcAAwAHAA0AAAADAAgAAwAHAA4AAAADAAkAAwAHAA8AAAAEAAAAAwAIAAYAAAAEAAEAAwAIAAcAAAAEAAIAAwAIAAgAAAAEAAMAAwAIAAkAAAAEAAQAAwAIAAoAAAAEAAUAAwAIAAsAAAAEAAYAAwAIAAwAAAAEAAcAAwAIAA0AAAAEAAgAAwAIAA4AAAAEAAkAAwAIAA8AAAAFAAAAAwAJAAYAAAAFAAEAAwAJAAcAAAAFAAIAAwAJAAgAAAAFAAMAAwAJAAkAAAAFAAQAAwAJAAoAAAAFAAUAAwAJAAsAAAAFAAYAAwAJAAwAAAAFAAcAAwAJAA0AAAAFAAgAAwAJAA4AAAAFAAkAAwAJAA8AAAAGAAAAAwAKAAYAAAAGAAEAAwAKAAcAAAAGAAIAAwAKAAgAAAAGAAMAAwAKAAkAAAAGAAQAAwAKAAoAAAAGAAUAAwAKAAsAAAAGAAYAAwAKAAwAAAAGAAcAAwAKAA0AAAAGAAgAAwAKAA4AAAAGAAkAAwAKAA8AAAAHAAAAAwALAAYAAAAHAAEAAwALAAcAAAAHAAIAAwALAAgAAAAHAAMAAwALAAkAAAAHAAQAAwALAAoAAAAHAAUAAwALAAsAAAAHAAYAAwALAAwAAAAHAAcAAwALAA0AAAAHAAgAAwALAA4AAAAHAAkAAwALAA8AAAAIAAAAAwAMAAYAAAAIAAEAAwAMAAcAAAAIAAIAAwAMAAgAAAAIAAMAAwAMAAkAAAAIAAQAAwAMAAoAAAAIAAUAAwAMAAsAAAAIAAYAAwAMAAwAAAAIAAcAAwAMAA0AAAAIAAgAAwAMAA4AAAAIAAkAAwAMAA8AAAAJAAAAAwANAAYAAAAJAAEAAwANAAcAAAAJAAIAAwANAAgAAAAJAAMAAwANAAkAAAAJAAQAAwANAAoAAAAJAAUAAwANAAsAAAAJAAYAAwANAAwAAAAJAAcAAwANAA0AAAAJAAgAAwANAA4AAAAJAAkAAwANAA8AAAAKAAAAAwAOAAYAAAAKAAEAAwAOAAcAAAAKAAIAAwAOAAgAAAAKAAMAAwAOAAkAAAAKAAQAAwAOAAoAAAAKAAUAAwAOAAsAAAAKAAYAAwAOAAwAAAAKAAcAAwAOAA0AAAAKAAgAAwAOAA4AAAAKAAkAAwAOAA8AAAALAAAAAwAPAAYAAAALAAEAAwAPAAcAAAALAAIAAwAPAAgAAAALAAMAAwAPAAkAAAALAAQAAwAPAAoAAAALAAUAAwAPAAsAAAALAAYAAwAPAAwAAAALAAcAAwAPAA0AAAALAAgAAwAPAA4AAAALAAkAAwAPAA8AAAA=")
+tile_set = SubResource("TileSet_hqtel")
+
+[node name="Player" parent="." unique_id=417445463 instance=ExtResource("2_h2yge")]
+position = Vector2(0, 320)
+
+[node name="Borders" type="StaticBody2D" parent="." unique_id=1498219455]
+texture_filter = 1
+
+[node name="Ceiling" type="CollisionShape2D" parent="Borders" unique_id=2078795527]
+texture_filter = 1
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="Floor" type="CollisionShape2D" parent="Borders" unique_id=961141646]
+texture_filter = 1
+position = Vector2(0, 636)
+shape = SubResource("RectangleShape2D_1bvp3")
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=648690730]
+
+[node name="ScoreLabel" type="Label" parent="UI" unique_id=738667914]
+texture_filter = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 70.0
+offset_bottom = 137.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 48
+text = "0"
+horizontal_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="UI" unique_id=361690416]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 0, 0.029463768, 1)
+theme_override_font_sizes/font_size = 32
+text = "PRESS SPACE/LEFT CLICK TO JUMP!"
+horizontal_alignment = 1
+vertical_alignment = 1
