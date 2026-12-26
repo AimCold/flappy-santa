@@ -62,4 +62,3 @@ func _on_player_died() -> void: #NEW
 	#"await" pauses this function for half a second so you can't instantly restart
 	#by accident while you're still spamming the jump button
 	can_restart = true
-	
