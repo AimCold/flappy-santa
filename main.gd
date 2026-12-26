@@ -23,6 +23,7 @@ func _ready() -> void: #NEW
 	player.died.connect(_on_player_died)
 	#whenever the player emits "died", run the function at the bottom of this script
 
+@warning_ignore("unused_parameter")
 func _process(delta: float) -> void:
 	borders.position.x = player.position.x
 
