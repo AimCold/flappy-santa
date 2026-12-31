@@ -30,7 +30,7 @@ script = ExtResource("1_h2yge")
 [node name="Parallax2D" type="Parallax2D" parent="." unique_id=1077860844]
 texture_filter = 1
 repeat_size = Vector2(640.305, 0)
-repeat_times = 3
+repeat_times = 5
 
 [node name="TileMapLayer" type="TileMapLayer" parent="Parallax2D" unique_id=1727565543]
 texture_filter = 1
